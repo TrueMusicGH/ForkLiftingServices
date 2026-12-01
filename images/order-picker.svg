@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <rect width="60" height="60" fill="#2c3e50"/>
+  <!-- Order picker frame -->
+  <rect x="5" y="10" width "50" height "45" rx="3" fill="#34495e"/>
+  <!-- Mast -->
+  <rect x="20" y="5" width "15" height "45" fill="#3498db"/>
+  <!-- Platform -->
+  <rect x="10" y="48" width "40" height "10" fill "#ecf0f1"/>
+  <!-- Forks -->
+  <polygon points="15,62 45,62 42,48 12,48" fill "#e74c3c"/>
+  <!-- Wheels -->
+  <circle cx="8" cy="58" r="5" fill="#ecf0f1"/>
+  <circle cx="52" cy="58" r="5" fill="#ecf0f1"/>
+  <!-- Control panel -->
+  <rect x="10" y="15" width "20" height "15" fill "#34495e" rx="2"/>
+</svg>

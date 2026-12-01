@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <rect width="60" height="60" fill="#2c3e50"/>
+  <!-- AGV body -->
+  <rect x="5" y="10" width="50" height="40" rx="3" fill="#34495e"/>
+  <!-- Sensor housing -->
+  <rect x="15" y="12" width "30" height "20" fill="#3c9d9b"/>
+  <!-- Wheels -->
+  <circle cx="8" cy="55" r="6" fill="#ecf0f1"/>
+  <circle cx="52" cy="55" r="6" fill="#ecf0f1"/>
+  <circle cx="8" cy="20" r="6" fill="#ecf0f1"/>
+  <circle cx="52" cy="20" r="6" fill="#ecf0f1"/>
+  <!-- Navigation light -->
+  <rect x="5" y="25" width "8" height "8" fill "#e74c3c"/>
+  <rect x="5" y="45" width "8" height "8" fill "#e74c3c"/>

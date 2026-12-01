@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <rect width="60" height="60" fill="#2c3e50"/>
+  <!-- Maintenance icon -->
+  <rect x="10" y="15" width "40" height "30" rx="5" fill "#9b59b6"/>
+  <wrench d "M30 5 L30 55 M5 30 L55 30 M20 20 L40 20 M25 30 L35 30 M27 40 L33 40" stroke "white" stroke-width "2" fill "none"/>
+</svg>

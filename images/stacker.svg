@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <rect width="60" height="60" fill="#2c3e50"/>
+  <!-- Stacker frame -->
+  <rect x="5" y="10" width="50" height="40" rx="3" fill="#34495e"/>
+  <!-- Mast poles -->
+  <rect x="20" y="5" width="15" height="45" fill="#3498db"/>
+  <rect x="30" y="5" width="15" height="45" fill="#3498db"/>
+  <!-- Forks -->
+  <polygon points="15,62 45,62 42,48 12,48" fill="#e74c3c"/>
+  <!-- Base -->
+  <rect x="8" y="55" width="12" height="8" fill="#34495e"/>
+  <rect x="44" y="55" width="12" height="8" fill="#34495e"/>
+  <line x1="8" y1="59" x2="52" y2="59" stroke="#bdc3c7"/>
+</svg>
